@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Daily Grind Coffee Co.</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Merriweather&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">The Daily Grind ☕</div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Wake Up To Something Better</h1>
+      <p>Freshly roasted coffee, baked goods, and a cozy place to sit down.</p>
+      <a href="#menu" class="btn">See Our Menu</a>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <div class="about-content">
+      <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=500" alt="Coffee shop interior">
+      <div class="about-text">
+        <p>The Daily Grind started in 2015 as a small counter with two chairs. Today we're still small on purpose — because good coffee deserves attention, not assembly lines.</p>
+        <p>Every bag is roasted in-house every week, and every pastry is baked before sunrise. That's the whole secret, really.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section id="menu" class="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-grid">
+      <div class="menu-item">
+        <h3>Espresso</h3>
+        <p>Bold and rich, pulled fresh every time.</p>
+        <span>$3.00</span>
+      </div>
+      <div class="menu-item">
+        <h3>Cappuccino</h3>
+        <p>Espresso, steamed milk, and thick foam.</p>
+        <span>$4.25</span>
+      </div>
+      <div class="menu-item">
+        <h3>Cold Brew</h3>
+        <p>Steeped 18 hours for a smooth finish.</p>
+        <span>$4.50</span>
+      </div>
+      <div class="menu-item">
+        <h3>Butter Croissant</h3>
+        <p>Flaky, buttery, baked fresh each morning.</p>
+        <span>$3.75</span>
+      </div>
+      <div class="menu-item">
+        <h3>Banana Bread</h3>
+        <p>Moist loaf with a hint of cinnamon.</p>
+        <span>$3.50</span>
+      </div>
+      <div class="menu-item">
+        <h3>Avocado Toast</h3>
+        <p>Sourdough, smashed avocado, chili flakes.</p>
+        <span>$6.00</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section id="testimonials" class="testimonials">
+    <h2>What People Say</h2>
+    <div class="testimonial-box">
+      <p id="testimonialText">"Best cold brew in town, hands down."</p>
+      <span id="testimonialAuthor">— Sarah M.</span>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact">
+    <h2>Get In Touch</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <p id="formStatus"></p>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>&copy; 2026 The Daily Grind Coffee Co. All rights reserved.</p>
+    <div class="socials">
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">Twitter</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
